@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Filmly 支持 · Support</title>
+<meta name="description" content="Filmly 使用帮助与联系方式。Filmly help and contact.">
+<style>
+  :root{--bg:#fff;--fg:#1c1c1e;--muted:#6b6b70;--line:#e5e5ea;--accent:#0b6e4f;--card:#f7f7f8;}
+  @media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f2f2f7;--muted:#9a9aa0;--line:#2c2c2e;--accent:#34c98a;--card:#1c1c1e;}}
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--fg);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue","Microsoft YaHei",sans-serif;line-height:1.75;font-size:17px;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:720px;margin:0 auto;padding:40px 24px 96px;}
+  .langbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:28px;}
+  .langbar button{font:inherit;font-size:14px;padding:6px 14px;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;cursor:pointer;}
+  .langbar button.active{background:var(--accent);color:#fff;border-color:var(--accent);}
+  .langbar .nav{margin-left:auto;font-size:14px;}
+  .langbar .nav a{color:var(--accent);text-decoration:none;}
+  h1{font-size:30px;margin:0 0 8px;letter-spacing:-0.02em;}
+  .updated{color:var(--muted);font-size:14px;border-bottom:1px solid var(--line);padding-bottom:20px;margin-bottom:24px;}
+  .lead{background:var(--card);border-left:3px solid var(--accent);padding:16px 20px;border-radius:10px;margin:20px 0 28px;font-size:16px;}
+  .contact{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:600;margin:8px 0 4px;}
+  h2{font-size:20px;margin:36px 0 10px;letter-spacing:-0.01em;}
+  p{margin:12px 0;} ul{padding-left:22px;margin:12px 0;} li{margin:6px 0;}
+  strong{font-weight:600;}
+  a{color:var(--accent);}
+  .q{font-weight:600;margin:20px 0 4px;}
+  footer{margin-top:52px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;}
+  .lang[hidden]{display:none;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="langbar">
+    <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
+    <button id="btn-en" onclick="setLang('en')">English</button>
+    <span class="nav"><a href="index.html">隐私政策 / Privacy →</a></span>
+  </div>
+
+  <!-- 中文 -->
+  <div id="zh" class="lang">
+    <h1>支持中心</h1>
+    <div class="updated">Filmly · 个人胶片器材与库存管理工具</div>
+    <div class="lead">遇到问题、有建议，或想反馈 Bug？直接发邮件给我，我会尽快回复 🙌</div>
+
+    <a class="contact" href="mailto:philz4631@gmail.com?subject=Filmly%20反馈">📧 联系开发者：philz4631@gmail.com</a>
+
+    <h2>常见问题</h2>
+
+    <div class="q">Q：我的数据安全吗？会被上传吗？</div>
+    <p>不会。Filmly 完全离线运行，所有数据只保存在你自己的设备上，开发者无法访问。详见<a href="index.html">隐私政策</a>。</p>
+
+    <div class="q">Q：换手机了，数据怎么迁移？</div>
+    <p>在 App 的「工具 / 设置」里使用「导出数据」备份成文件，在新设备上用「导入数据」恢复即可。建议定期导出备份。</p>
+
+    <div class="q">Q：测光 / 测距结果准不准？</div>
+    <p>这些功能基于设备传感器与算法估算，<strong>仅供参考</strong>。正式拍摄请以你的专业判断与专用设备为准。</p>
+
+    <div class="q">Q：为什么要相机 / 位置权限？</div>
+    <p>相机用于测光表、测距仪和拍照识别胶卷；位置（可选）用于把拍摄地点记到你自己的胶卷上。全部在本地处理，不会上传。可随时在系统设置里关闭。</p>
+
+    <div class="q">Q：胶卷型号识别错了怎么办？</div>
+    <p>识别结果可能有误，你可以手动修改或新建型号。也欢迎邮件反馈，帮助我们改进。</p>
+
+    <h2>反馈建议</h2>
+    <p>新功能想法、想要支持的胶卷型号、界面体验问题，都欢迎邮件告诉我，这对一个独立开发的小 App 帮助很大 ❤️</p>
+  </div>
+
+  <!-- English -->
+  <div id="en" class="lang" hidden>
+    <h1>Support</h1>
+    <div class="updated">Filmly · Personal film gear & inventory manager</div>
+    <div class="lead">Got a question, suggestion, or bug to report? Just email me and I'll get back to you as soon as I can 🙌</div>
+
+    <a class="contact" href="mailto:philz4631@gmail.com?subject=Filmly%20Feedback">📧 Contact the developer: philz4631@gmail.com</a>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="q">Q: Is my data safe? Does it get uploaded?</div>
+    <p>No. Filmly runs fully offline. All data stays on your own device and the developer cannot access it. See the <a href="index.html">Privacy Policy</a>.</p>
+
+    <div class="q">Q: How do I move my data to a new phone?</div>
+    <p>Use "Export Data" in the app's Tools/Settings to back up to a file, then "Import Data" on the new device to restore. Regular backups are recommended.</p>
+
+    <div class="q">Q: How accurate are the light meter / rangefinder?</div>
+    <p>These features are estimates based on device sensors and algorithms and are <strong>for reference only</strong>. For serious work, rely on your own judgment and dedicated equipment.</p>
+
+    <div class="q">Q: Why does it need camera / location permission?</div>
+    <p>Camera is used for the light meter, rangefinder, and film recognition; location (optional) attaches a shooting place to your own film records. Everything is processed locally and never uploaded. You can disable these anytime in Settings.</p>
+
+    <div class="q">Q: Film recognition got it wrong — what do I do?</div>
+    <p>Recognition can be imperfect; you can edit it manually or create a new stock. Feedback by email is always welcome and helps us improve.</p>
+
+    <h2>Feedback</h2>
+    <p>Ideas for new features, film stocks you'd like supported, or UI issues — please email me. It means a lot for a small indie app ❤️</p>
+  </div>
+
+  <footer>Filmly · <a href="index.html">隐私政策 / Privacy Policy</a> · <a href="terms.html">用户协议 / Terms of Use</a></footer>
+</div>
+<script>
+function setLang(l){
+  var zh=l==='zh';
+  document.getElementById('zh').hidden=!zh;
+  document.getElementById('en').hidden=zh;
+  document.getElementById('btn-zh').classList.toggle('active',zh);
+  document.getElementById('btn-en').classList.toggle('active',!zh);
+  document.documentElement.lang = zh?'zh-CN':'en';
+}
+if((navigator.language||'').toLowerCase().indexOf('zh')!==0){setLang('en');}
+</script>
+</body>
+</html>
